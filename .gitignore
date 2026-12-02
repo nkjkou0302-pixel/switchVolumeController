@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.log
+settings.json
+settings.tmp
+*.lnk
+.replay_buffer/
+
+Clips/
+mixer_volume.json
+mixer_volume.tmp
+*-preview.png
